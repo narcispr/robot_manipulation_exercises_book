@@ -8,4 +8,4 @@
 * Robòtica
 
 The book contains exercises from previous exams, curated by Dr. Narcís Palomeras and Professor Pere Ridao, as well as contributions from many other professors.
-This is a dynamic and evolving resource, with new exercises added every year. The latest version of the book can be accessed from [here](versions/robot_manipulation_exercises_v2024a.pdf).
+This is a dynamic and evolving resource, with new exercises added every year. The latest version of the book can be accessed from [here](versions/robot_manipulation_exercises_v2025a.pdf).
